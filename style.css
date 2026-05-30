@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #D99F41;
+    text-align: rgb(201, 204, 14)
+  ;
+    padding: 30px;
+    
+  }
+
+  p{
+    color: #0b7a39;
+  }
+
+  .cartao {
+    background-color: #415FD9;
+    border: 20px solid #D9CA6B;
+    border-radius: 0px;
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  .titulo {
+    font-size: 32px;
+    color: #c7c421;
+  }
+
+  .mensagem {
+    font-size: 20px;
+    margin: 20px 0;
+    color: #58B88C; */
+  }
+
+  .assinatura {
+    margin-top: 20px;
+    font-style: italic;
+    color: #03BB85 
+  ;
+  }
+
+  .imagem-familiar {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+
+  .decoracao {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #D95966;
+    color: white;
+    border: none;
+    border-radius: 0px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  button:hover {
+    background-color:#D988CF
+  }
+
+
+  
